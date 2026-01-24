@@ -1,0 +1,175 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--color-text-main);
+}
+
+.privacyBtn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.8rem;
+    color: var(--color-text-muted);
+    transition: color 0.2s;
+}
+
+.privacyBtn:hover {
+    color: var(--color-primary);
+}
+
+.scene {
+    width: 100%;
+    max-width: 400px;
+    height: 220px;
+    perspective: 1000px;
+    cursor: pointer;
+}
+
+.card {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transform-style: preserve-3d;
+}
+
+.cardFace {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: var(--radius-xl);
+    padding: 24px;
+    box-shadow: var(--shadow-xl);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.cardFront {
+    background: linear-gradient(135deg, #1e1b4b, #312e81);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.cardBack {
+    background: linear-gradient(135deg, #312e81, #1e1b4b);
+    color: white;
+    transform: rotateY(180deg);
+}
+
+.cardTop {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.cardType {
+    font-weight: 800;
+    font-style: italic;
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+}
+
+.cardNumber {
+    font-size: 1.5rem;
+    letter-spacing: 4px;
+    font-family: 'Courier New', monospace;
+    margin: 16px 0;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.cardBottom {
+    display: flex;
+    justify-content: space-between;
+    text-transform: uppercase;
+}
+
+.cardInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.label {
+    font-size: 0.6rem;
+    opacity: 0.7;
+    letter-spacing: 1px;
+}
+
+.value {
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.cardBalance {
+    position: absolute;
+    top: 24px;
+    right: 24px;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 4px 8px;
+    border-radius: 4px;
+    backdrop-filter: blur(4px);
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+/* Back face styles */
+.magneticStrip {
+    background: #111;
+    height: 40px;
+    width: calc(100% + 48px);
+    margin: 20px -24px 0;
+}
+
+.signatureRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.cvvBox {
+    background: white;
+    color: black;
+    padding: 8px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.cvvLabel {
+    font-size: 0.6rem;
+    color: #666;
+}
+
+.cvvValue {
+    font-family: 'Courier New', monospace;
+    font-weight: 700;
+}
+
+.backText {
+    font-size: 0.6rem;
+    opacity: 0.6;
+    margin-top: auto;
+    text-align: center;
+}
+
+.hint {
+    text-align: center;
+    font-size: 0.8rem;
+    color: var(--color-text-muted);
+}

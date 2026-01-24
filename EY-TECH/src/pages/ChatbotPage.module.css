@@ -1,0 +1,221 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background-color: var(--color-bg-card);
+    border-radius: var(--radius-xl);
+    border: 1px solid var(--color-border);
+    overflow: hidden;
+    max-width: 900px;
+    margin: 0 auto;
+    box-shadow: var(--shadow-sm);
+}
+
+.header {
+    padding: 20px;
+    border-bottom: 1px solid var(--color-border);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background-color: var(--color-bg-base);
+}
+
+.headerControls {
+    margin-left: auto;
+    display: flex;
+    gap: 8px;
+}
+
+.smallBtn {
+    padding: 6px 12px;
+    font-size: 0.8rem;
+    border-radius: 6px;
+    border: 1px solid var(--color-border);
+    background-color: var(--color-bg-card);
+    color: var(--color-text-main);
+    transition: all 0.2s;
+    cursor: pointer;
+}
+
+.smallBtn:hover {
+    background-color: var(--color-bg-base);
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.headerInfo h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--color-text-main);
+}
+
+.headerInfo span {
+    font-size: 0.8rem;
+    color: #10b981;
+    /* Green for online */
+    font-weight: 500;
+}
+
+.messages {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    background-color: var(--color-bg-card);
+}
+
+.bubble {
+    max-width: 80%;
+    padding: 12px 16px;
+    border-radius: 12px;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    gap: 8px;
+}
+
+.user {
+    align-self: flex-end;
+    background-color: var(--color-primary);
+    color: white;
+    border-bottom-right-radius: 4px;
+}
+
+.bot {
+    align-self: flex-start;
+    background-color: var(--color-bg-base);
+    /* Ensure contrast */
+    color: var(--color-text-main);
+    border: 1px solid var(--color-border);
+    border-bottom-left-radius: 4px;
+}
+
+.botAvatar {
+    width: 24px;
+    height: 24px;
+    background-color: var(--color-primary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    flex-shrink: 0;
+}
+
+.footer {
+    padding: 20px;
+    border-top: 1px solid var(--color-border);
+    background-color: var(--color-bg-card);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.suggestions {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 4px;
+}
+
+.suggestions button {
+    white-space: nowrap;
+    padding: 6px 12px;
+    border-radius: 99px;
+    background-color: var(--color-bg-base);
+    border: 1px solid var(--color-border);
+    color: var(--color-text-main);
+    font-size: 0.85rem;
+    transition: all 0.2s;
+}
+
+.suggestions button:hover {
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+}
+
+.inputArea {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    background-color: var(--color-bg-base);
+    padding: 8px 12px;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-border);
+}
+
+.inputArea input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: var(--color-text-main);
+    font-size: 0.95rem;
+}
+
+.attachBtn,
+.sendBtn {
+    color: var(--color-text-muted);
+    padding: 8px;
+    border-radius: 50%;
+    transition: all 0.2s;
+}
+
+.sendBtn {
+    background-color: var(--color-primary);
+    color: white;
+}
+
+.sendBtn:hover {
+    opacity: 0.9;
+}
+
+.typingIndicator {
+    display: flex;
+    gap: 4px;
+    padding: 4px 0;
+}
+
+.typingIndicator span {
+    width: 6px;
+    height: 6px;
+    background-color: var(--color-text-muted);
+    border-radius: 50%;
+    animation: bounce 1.4s infinite ease-in-out both;
+}
+
+.typingIndicator span:nth-child(1) {
+    animation-delay: -0.32s;
+}
+
+.typingIndicator span:nth-child(2) {
+    animation-delay: -0.16s;
+}
+
+@keyframes bounce {
+
+    0%,
+    80%,
+    100% {
+        transform: scale(0);
+    }
+
+    40% {
+        transform: scale(1);
+    }
+}

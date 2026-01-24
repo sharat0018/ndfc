@@ -1,0 +1,97 @@
+.container {
+    background-color: var(--color-bg-card);
+    border-radius: var(--radius-xl);
+    padding: 24px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    height: 100%;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h3 {
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.controls {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.select {
+    padding: 4px 8px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--color-border);
+    background-color: var(--color-bg-base);
+    color: var(--color-text-main);
+    font-size: 0.8rem;
+    outline: none;
+}
+
+.toggles {
+    display: flex;
+    background-color: var(--color-bg-base);
+    border-radius: var(--radius-sm);
+    padding: 2px;
+    border: 1px solid var(--color-border);
+}
+
+.toggleBtn {
+    font-size: 0.75rem;
+    padding: 4px 8px;
+    border-radius: 4px;
+    color: var(--color-text-muted);
+    transition: all 0.2s;
+}
+
+.toggleBtn.active {
+    background-color: var(--color-bg-card);
+    color: var(--color-text-main);
+    box-shadow: var(--shadow-sm);
+    font-weight: 500;
+}
+
+.chartArea {
+    flex: 1;
+    min-height: 200px;
+}
+
+.legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: center;
+}
+
+.legendItem {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.8rem;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+}
+
+.legendLabel {
+    color: var(--color-text-muted);
+}
+
+.legendValue {
+    font-weight: 600;
+    color: var(--color-text-main);
+}

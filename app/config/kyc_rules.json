@@ -1,0 +1,59 @@
+{
+  "required_documents": {
+    "PERSONAL_LOAN": [
+      "PAN",
+      "AADHAAR",
+      "BANK_STATEMENT_6M",
+      "PHOTO",
+      "SALARY_SLIP_3M"
+    ],
+    "HOME_LOAN": [
+      "PAN",
+      "AADHAAR",
+      "BANK_STATEMENT_6M",
+      "PHOTO",
+      "SALARY_SLIP_3M",
+      "PROPERTY_DOCS",
+      "VALUATION_REPORT"
+    ],
+    "BUSINESS_LOAN": [
+      "PAN",
+      "AADHAAR",
+      "BANK_STATEMENT_12M",
+      "PHOTO",
+      "ITR_2Y",
+      "GST_RETURNS",
+      "BUSINESS_PROOF"
+    ],
+    "VEHICLE_LOAN": [
+      "PAN",
+      "AADHAAR",
+      "BANK_STATEMENT_6M",
+      "PHOTO",
+      "SALARY_SLIP_3M",
+      "VEHICLE_INVOICE"
+    ],
+    "LOAN_AGAINST_PROPERTY": [
+      "PAN",
+      "AADHAAR",
+      "BANK_STATEMENT_6M",
+      "PHOTO",
+      "PROPERTY_DOCS",
+      "VALUATION_REPORT",
+      "TITLE_DEED"
+    ],
+    "LOAN_AGAINST_SECURITIES": [
+      "PAN",
+      "AADHAAR",
+      "BANK_STATEMENT_6M",
+      "PHOTO",
+      "DEMAT_STATEMENT",
+      "PORTFOLIO_VALUATION"
+    ]
+  },
+  "verification_levels": {
+    "basic": ["PAN", "AADHAAR"],
+    "standard": ["PAN", "AADHAAR", "BANK_STATEMENT_6M"],
+    "enhanced": ["PAN", "AADHAAR", "BANK_STATEMENT_6M", "PHOTO", "ADDRESS_PROOF"]
+  }
+}

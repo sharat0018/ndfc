@@ -1,0 +1,53 @@
+{
+  "risk_scoring": {
+    "credit_score_weight": 0.4,
+    "stability_weight": 0.3,
+    "repayment_weight": 0.2,
+    "foir_weight": 0.1
+  },
+  "risk_bands": {
+    "LOW": {"min": 80, "max": 100},
+    "MEDIUM": {"min": 60, "max": 79},
+    "HIGH": {"min": 40, "max": 59},
+    "VERY_HIGH": {"min": 0, "max": 39}
+  },
+  "stability_rules": {
+    "salaried": {
+      "min_job_tenure_months": 6,
+      "penalty_low_tenure": 30,
+      "penalty_unstable_salary": 20,
+      "penalty_declining_balance": 25,
+      "penalty_volatile_balance": 15
+    },
+    "self_employed": {
+      "min_business_vintage_months": 24,
+      "penalty_low_vintage": 40,
+      "penalty_unstable_income": 30
+    }
+  },
+  "repayment_rules": {
+    "dpd_penalty": {
+      "0": 0,
+      "1": 25,
+      "2+": 50
+    },
+    "bounce_penalty": {
+      "0": 0,
+      "1": 20,
+      "2+": 40
+    },
+    "recent_delinquency_penalty": 30
+  },
+  "anomaly_detection": {
+    "income_spike_threshold": 1.5,
+    "repeated_attempts_window_days": 30,
+    "repeated_attempts_threshold": 3,
+    "amount_escalation_threshold": 2.0
+  },
+  "fraud_patterns": {
+    "device_max_customers": 5,
+    "device_high_frequency_threshold": 10,
+    "device_high_frequency_window_days": 1,
+    "ip_max_customers": 10
+  }
+}

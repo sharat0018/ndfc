@@ -1,0 +1,32 @@
+[
+  {
+    "loan_id": "LOAN001",
+    "customer_id": "CUST001",
+    "loan_type": "PERSONAL_LOAN",
+    "sanctioned_amount": 300000,
+    "outstanding_principal": 250000,
+    "emi_amount": 8500,
+    "interest_rate": 12.5,
+    "remaining_tenure_months": 30,
+    "next_due_date": "2024-02-05",
+    "overdue_amount": 0,
+    "total_paid": 50000,
+    "status": "ACTIVE",
+    "tenure_completed_months": 6
+  },
+  {
+    "loan_id": "LOAN002",
+    "customer_id": "CUST002",
+    "loan_type": "HOME_LOAN",
+    "sanctioned_amount": 2500000,
+    "outstanding_principal": 2400000,
+    "emi_amount": 22000,
+    "interest_rate": 8.5,
+    "remaining_tenure_months": 228,
+    "next_due_date": "2024-02-01",
+    "overdue_amount": 0,
+    "total_paid": 100000,
+    "status": "ACTIVE",
+    "tenure_completed_months": 12
+  }
+]

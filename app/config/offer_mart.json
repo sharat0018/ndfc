@@ -1,0 +1,50 @@
+{
+  "PERSONAL_LOAN": {
+    "min_amount": 50000,
+    "max_amount": 2500000,
+    "tenure_options": [12, 24, 36, 48, 60],
+    "base_rate": 12.5,
+    "rate_range": [10.5, 18.0],
+    "processing_fee_pct": 2.0
+  },
+  "HOME_LOAN": {
+    "min_amount": 500000,
+    "max_amount": 50000000,
+    "tenure_options": [120, 180, 240, 300],
+    "base_rate": 8.5,
+    "rate_range": [8.0, 10.5],
+    "processing_fee_pct": 0.5
+  },
+  "BUSINESS_LOAN": {
+    "min_amount": 100000,
+    "max_amount": 5000000,
+    "tenure_options": [12, 24, 36, 48],
+    "base_rate": 14.0,
+    "rate_range": [12.0, 20.0],
+    "processing_fee_pct": 2.5
+  },
+  "VEHICLE_LOAN": {
+    "min_amount": 50000,
+    "max_amount": 2000000,
+    "tenure_options": [12, 24, 36, 48, 60],
+    "base_rate": 10.5,
+    "rate_range": [9.5, 14.0],
+    "processing_fee_pct": 1.5
+  },
+  "LOAN_AGAINST_PROPERTY": {
+    "min_amount": 500000,
+    "max_amount": 10000000,
+    "tenure_options": [60, 120, 180, 240],
+    "base_rate": 10.5,
+    "rate_range": [9.5, 13.0],
+    "processing_fee_pct": 1.0
+  },
+  "LOAN_AGAINST_SECURITIES": {
+    "min_amount": 100000,
+    "max_amount": 5000000,
+    "tenure_options": [12, 24, 36, 48],
+    "base_rate": 9.5,
+    "rate_range": [9.0, 12.0],
+    "processing_fee_pct": 1.0
+  }
+}

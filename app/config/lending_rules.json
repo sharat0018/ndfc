@@ -1,0 +1,39 @@
+{
+  "credit_score_bands": {
+    "reject_below": 700,
+    "conditional_range": [700, 740],
+    "approve_above": 740
+  },
+  "foir_thresholds": {
+    "max_foir": 50,
+    "conditional_foir": 40,
+    "optimal_foir": 35
+  },
+  "dpd_rules": {
+    "max_dpd_months": 1,
+    "reject_above": 2
+  },
+  "bounce_rules": {
+    "max_bounces": 1,
+    "reject_above": 2
+  },
+  "ltv_settings": {
+    "HOME_LOAN": {
+      "max_ltv_below_30L": 0.80,
+      "max_ltv_above_30L": 0.75
+    },
+    "VEHICLE_LOAN": {
+      "used_car": 0.80,
+      "two_wheeler": 0.85
+    },
+    "LOAN_AGAINST_PROPERTY": {
+      "residential": 0.65,
+      "commercial": 0.55
+    },
+    "LOAN_AGAINST_SECURITIES": {
+      "mutual_funds": 0.50,
+      "shares": 0.50,
+      "bonds": 0.70
+    }
+  }
+}

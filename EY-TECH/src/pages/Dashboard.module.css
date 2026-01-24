@@ -1,0 +1,47 @@
+.dashboard {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+@media (min-width: 1024px) {
+    .dashboard {
+        grid-template-columns: 1.2fr 1fr;
+        grid-template-rows: auto;
+    }
+}
+
+.leftColumn {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.rightColumn {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.chartSection {
+    height: 400px;
+}
+
+.promoCard {
+    background: linear-gradient(135deg, var(--color-accent), var(--color-primary));
+    color: white;
+    padding: 24px;
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-md);
+}
+
+.promoCard h3 {
+    font-size: 1.25rem;
+    margin-bottom: 8px;
+}
+
+.promoCard p {
+    opacity: 0.9;
+}

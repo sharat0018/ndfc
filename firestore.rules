@@ -1,0 +1,103 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Customer data - restricted access
+    match /customers/{customerId} {
+      allow read, write: if request.auth != null && 
+        (request.auth.token.role == 'admin' || 
+         request.auth.token.role == 'agent' ||
+         request.auth.uid == customerId);
+    }
+    
+    // Loan applications - agent and admin access
+    match /loan_applications/{applicationId} {
+      allow read, write: if request.auth != null && 
+        (request.auth.token.role == 'admin' || 
+         request.auth.token.role == 'agent' ||
+         request.auth.token.role == 'underwriter');
+    }
+    
+    // Customer interactions - agent access
+    match /interactions/{interactionId} {
+      allow read, write: if request.auth != null && 
+        (request.auth.token.role == 'admin' || 
+         request.auth.token.role == 'agent');
+    }
+    
+    // Documents - restricted access
+    match /documents/{documentId} {
+      allow read, write: if request.auth != null && 
+        (request.auth.token.role == 'admin' || 
+         request.auth.token.role == 'agent' ||
+         request.auth.token.role == 'verification_officer');
+    }
+    
+    // Payment records - read-only for agents, write for payment system
+    match /payments/{paymentId} {
+      allow read: if request.auth != null && 
+        (request.auth.token.role == 'admin' || 
+         request.auth.token.role == 'agent');
+      allow write: if request.auth != null && 
+        (request.auth.token.role == 'admin' || 
+         request.auth.token.role == 'payment_system');
+    }
+    
+    // Credit bureau data - restricted access
+    match /credit_bureau/{bureauId} {
+      allow read, write: if request.auth != null && 
+        (request.auth.token.role == 'admin' || 
+         request.auth.token.role == 'underwriter');
+    }
+    
+    // Bank statements - underwriter access
+    match /bank_statements/{statementId} {
+      allow read, write: if request.auth != null && 
+        (request.auth.token.role == 'admin' || 
+         request.auth.token.role == 'underwriter' ||
+         request.auth.token.role == 'verification_officer');
+    }
+    
+    // Risk assessments - underwriter and admin only
+    match /risk_assessments/{assessmentId} {
+      allow read, write: if request.auth != null && 
+        (request.auth.token.role == 'admin' || 
+         request.auth.token.role == 'underwriter');
+    }
+    
+    // Customer journeys - analytics team
+    match /journeys/{journeyId} {
+      allow read: if request.auth != null && 
+        (request.auth.token.role == 'admin' || 
+         request.auth.token.role == 'analytics');
+      allow write: if request.auth != null;
+    }
+    
+    // Business metrics - admin and analytics only
+    match /metrics/{date} {
+      allow read, write: if request.auth != null && 
+        (request.auth.token.role == 'admin' || 
+         request.auth.token.role == 'analytics');
+    }
+    
+    // System logs - admin only
+    match /audit_logs/{logId} {
+      allow read: if request.auth != null && 
+        request.auth.token.role == 'admin';
+      allow write: if request.auth != null;
+    }
+    
+    // Public data (rates, offers) - read-only for all authenticated users
+    match /public_data/{document} {
+      allow read: if request.auth != null;
+      allow write: if request.auth != null && 
+        request.auth.token.role == 'admin';
+    }
+    
+    // Session data - temporary storage
+    match /sessions/{sessionId} {
+      allow read, write: if request.auth != null;
+    }
+  }
+}

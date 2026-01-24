@@ -1,0 +1,18 @@
+{
+  "subsidy_rates": {
+    "EWS_LIG": 6.5,
+    "MIG1": 4.0,
+    "MIG2": 3.0
+  },
+  "max_loan_eligible": {
+    "EWS_LIG": 600000,
+    "MIG1": 900000,
+    "MIG2": 1200000
+  },
+  "income_limits": {
+    "EWS_LIG": 600000,
+    "MIG1": 1200000,
+    "MIG2": 1800000
+  },
+  "subsidy_tenure_years": 20
+}

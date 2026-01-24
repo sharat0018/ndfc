@@ -1,0 +1,148 @@
+.section {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.sectionHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.sectionHeader h2 {
+    font-size: 1.1rem;
+    color: var(--color-text-main);
+}
+
+.viewAllBtn {
+    color: var(--color-primary);
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.cardGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background-color: var(--color-bg-card);
+    border-radius: var(--radius-lg);
+    padding: 20px;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--color-border);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.cardTop {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.iconBox {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.badge {
+    padding: 4px 8px;
+    background-color: var(--color-bg-base);
+    border-radius: 4px;
+    font-size: 0.75rem;
+    color: var(--color-text-muted);
+    border: 1px solid var(--color-border);
+}
+
+.cardTitle {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--color-text-main);
+}
+
+.statsRow {
+    display: flex;
+    justify-content: space-between;
+}
+
+.stat {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.stat label {
+    font-size: 0.75rem;
+    color: var(--color-text-muted);
+}
+
+.stat span {
+    font-weight: 600;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.positive {
+    color: #10b981;
+}
+
+.sipInfo {
+    font-size: 0.8rem;
+    color: var(--color-text-muted);
+    background-color: rgba(99, 102, 241, 0.1);
+    padding: 8px;
+    border-radius: 4px;
+    text-align: center;
+}
+
+.actions {
+    display: flex;
+    gap: 8px;
+    margin-top: auto;
+}
+
+.primaryBtn,
+.secondaryBtn {
+    flex: 1;
+    padding: 8px;
+    border-radius: var(--radius-sm);
+    font-size: 0.85rem;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.primaryBtn {
+    background-color: var(--color-primary);
+    color: white;
+}
+
+.primaryBtn:hover {
+    background-color: var(--color-primary-dark);
+}
+
+.secondaryBtn {
+    border: 1px solid var(--color-border);
+    color: var(--color-text-muted);
+}
+
+.secondaryBtn:hover {
+    background-color: var(--color-bg-base);
+    color: var(--color-text-main);
+}

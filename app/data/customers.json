@@ -1,0 +1,52 @@
+[
+  {
+    "customer_id": "CUST001",
+    "name": "Rajesh Kumar",
+    "age": 32,
+    "segment": "SALARIED",
+    "monthly_income": 75000,
+    "existing_emi": 5000,
+    "employment_type": "salaried",
+    "job_tenure_months": 48,
+    "employer_category": "Category A",
+    "salary_stable": true,
+    "balance_trend": "stable",
+    "kyc_complete": true,
+    "pan_verified": true,
+    "aadhaar_verified": true,
+    "bank_verified": true
+  },
+  {
+    "customer_id": "CUST002",
+    "name": "Priya Sharma",
+    "age": 28,
+    "segment": "SALARIED",
+    "monthly_income": 50000,
+    "existing_emi": 0,
+    "employment_type": "salaried",
+    "job_tenure_months": 24,
+    "employer_category": "Category B",
+    "salary_stable": true,
+    "balance_trend": "stable",
+    "kyc_complete": true,
+    "pan_verified": true,
+    "aadhaar_verified": true,
+    "bank_verified": true
+  },
+  {
+    "customer_id": "CUST003",
+    "name": "Amit Patel",
+    "age": 40,
+    "segment": "SELF_EMPLOYED",
+    "monthly_income": 120000,
+    "existing_emi": 15000,
+    "employment_type": "self_employed",
+    "job_tenure_months": 60,
+    "salary_stable": true,
+    "balance_trend": "stable",
+    "kyc_complete": true,
+    "pan_verified": true,
+    "aadhaar_verified": true,
+    "bank_verified": true
+  }
+]

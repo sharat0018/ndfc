@@ -1,0 +1,32 @@
+{
+  "packages": {
+    "loan_only": {
+      "rate_discount": 0.0,
+      "products": ["LOAN_ONLY"],
+      "min_income": 0
+    },
+    "protection_bundle": {
+      "rate_discount": 0.25,
+      "products": ["LOAN", "CREDIT_PROTECTION"],
+      "min_income": 25000,
+      "insurance_cost_pct": 0.5
+    },
+    "wealth_bundle": {
+      "rate_discount": 0.50,
+      "products": ["LOAN", "MUTUAL_FUND_SIP"],
+      "min_income": 50000,
+      "min_sip_amount": 2000
+    }
+  },
+  "eligibility_rules": {
+    "protection_bundle": {
+      "min_credit_score": 700,
+      "min_income": 25000
+    },
+    "wealth_bundle": {
+      "min_credit_score": 720,
+      "min_income": 50000,
+      "segments": ["SALARIED", "SELF_EMPLOYED"]
+    }
+  }
+}

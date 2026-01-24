@@ -1,0 +1,102 @@
+// Loan Product Types
+export const LOAN_TYPES = {
+    PERSONAL_LOAN: 'PERSONAL_LOAN',
+    HOME_LOAN: 'HOME_LOAN',
+    BUSINESS_LOAN: 'BUSINESS_LOAN',
+    VEHICLE_LOAN: 'VEHICLE_LOAN',
+    LOAN_AGAINST_PROPERTY: 'LOAN_AGAINST_PROPERTY',
+    LOAN_AGAINST_SECURITIES: 'LOAN_AGAINST_SECURITIES',
+};
+
+// Calculator Types
+export const CALCULATOR_TYPES = {
+    EMI: 'EMI',
+    ELIGIBILITY: 'ELIGIBILITY',
+    BALANCE_TRANSFER: 'BALANCE_TRANSFER',
+    TOP_UP: 'TOP_UP',
+    PMAY_SUBSIDY: 'PMAY_SUBSIDY',
+    AREA_CONVERSION: 'AREA_CONVERSION',
+    STAMP_DUTY: 'STAMP_DUTY',
+};
+
+// Service Intent Types
+export const SERVICE_INTENTS = {
+    LOAN_STATUS: 'LOAN_STATUS',
+    EMI_CALCULATION: 'EMI_CALCULATION',
+    ELIGIBILITY_CHECK: 'ELIGIBILITY_CHECK',
+    DOWNLOAD_STATEMENT: 'DOWNLOAD_STATEMENT',
+    REPAYMENT_SCHEDULE: 'REPAYMENT_SCHEDULE',
+    FORECLOSURE_QUOTE: 'FORECLOSURE_QUOTE',
+    RAISE_GRIEVANCE: 'RAISE_GRIEVANCE',
+};
+
+// Sectors
+export const SECTORS = {
+    LENDING: 'LENDING',
+    WEALTH: 'WEALTH',
+    INSURANCE: 'INSURANCE',
+    SERVICE: 'SERVICE',
+};
+
+// Customer Segments
+export const CUSTOMER_SEGMENTS = {
+    SALARIED: 'SALARIED',
+    SELF_EMPLOYED: 'SELF_EMPLOYED',
+    BUSINESS: 'BUSINESS',
+};
+
+// Employment Types
+export const EMPLOYMENT_TYPES = {
+    SALARIED: 'salaried',
+    SELF_EMPLOYED: 'self_employed',
+    BUSINESS: 'business',
+};
+
+// Document Types
+export const DOCUMENT_TYPES = {
+    AADHAAR: 'aadhaar',
+    PAN: 'pan',
+    SALARY_SLIP: 'salary_slip',
+    BANK_STATEMENT: 'bank_statement',
+    ITR: 'itr',
+    PROPERTY_PAPERS: 'property_papers',
+    VEHICLE_RC: 'vehicle_rc',
+    BUSINESS_PROOF: 'business_proof',
+};
+
+// Cross-sell Package Types
+export const CROSS_SELL_PACKAGES = {
+    LOAN_ONLY: 'LOAN_ONLY',
+    PROTECTION_BUNDLE: 'PROTECTION_BUNDLE',
+    WEALTH_BUNDLE: 'WEALTH_BUNDLE',
+};
+
+// Application Status
+export const APPLICATION_STATUS = {
+    PENDING: 'PENDING',
+    APPROVED: 'APPROVED',
+    REJECTED: 'REJECTED',
+    CONDITIONAL: 'CONDITIONAL',
+    MANUAL_REVIEW: 'MANUAL_REVIEW',
+};
+
+// Risk Levels
+export const RISK_LEVELS = {
+    LOW: 'LOW',
+    MEDIUM: 'MEDIUM',
+    HIGH: 'HIGH',
+    VERY_HIGH: 'VERY_HIGH',
+};
+
+export default {
+    LOAN_TYPES,
+    CALCULATOR_TYPES,
+    SERVICE_INTENTS,
+    SECTORS,
+    CUSTOMER_SEGMENTS,
+    EMPLOYMENT_TYPES,
+    DOCUMENT_TYPES,
+    CROSS_SELL_PACKAGES,
+    APPLICATION_STATUS,
+    RISK_LEVELS,
+};

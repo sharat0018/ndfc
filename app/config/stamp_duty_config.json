@@ -1,0 +1,36 @@
+{
+  "state_rates": {
+    "Maharashtra": {
+      "stamp_duty": 5.0,
+      "registration": 1.0
+    },
+    "Karnataka": {
+      "stamp_duty": 5.0,
+      "registration": 1.0
+    },
+    "Delhi": {
+      "stamp_duty": 6.0,
+      "registration": 1.0
+    },
+    "Tamil Nadu": {
+      "stamp_duty": 7.0,
+      "registration": 1.0
+    },
+    "Gujarat": {
+      "stamp_duty": 4.9,
+      "registration": 1.0
+    },
+    "Rajasthan": {
+      "stamp_duty": 5.0,
+      "registration": 1.0
+    },
+    "Uttar Pradesh": {
+      "stamp_duty": 7.0,
+      "registration": 1.0
+    },
+    "West Bengal": {
+      "stamp_duty": 6.0,
+      "registration": 1.0
+    }
+  }
+}

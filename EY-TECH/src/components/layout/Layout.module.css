@@ -1,0 +1,43 @@
+.layout {
+    display: flex;
+    min-height: 100vh;
+    position: relative;
+}
+
+.mainWrapper {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    margin-left: 260px;
+    /* Add left margin to account for fixed sidebar */
+}
+
+.content {
+    flex: 1;
+    padding: 32px;
+    overflow-y: auto;
+    height: calc(100vh - 70px);
+    /* Subtract topbar height */
+    background-color: var(--color-bg-base);
+}/* ... existing ... */
+
+@media (max-width: 768px) {
+    .content {
+        padding: 16px;
+        height: calc(100vh - 60px); /* Adjust for potentially smaller topbar height if changed */
+    }
+}
+
+@media (max-width: 768px) {
+    .content {
+        padding-bottom: 80px; /* Space for Bottom Nav */
+        height: auto; /* Allow scrolling */
+        overflow-y: visible; /* Let body scroll */
+    }
+    
+    .layout {
+        height: auto; /* Let body scroll */
+        min-height: 100vh;
+    }
+}

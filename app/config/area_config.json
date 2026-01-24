@@ -1,0 +1,16 @@
+{
+  "conversions": {
+    "sqft_to_sqm": 0.092903,
+    "sqft_to_sqyd": 0.111111,
+    "sqft_to_acre": 0.000022957,
+    "sqm_to_sqft": 10.7639,
+    "sqm_to_sqyd": 1.19599,
+    "sqm_to_acre": 0.000247105,
+    "sqyd_to_sqft": 9.0,
+    "sqyd_to_sqm": 0.836127,
+    "sqyd_to_acre": 0.000206612,
+    "acre_to_sqft": 43560,
+    "acre_to_sqm": 4046.86,
+    "acre_to_sqyd": 4840
+  }
+}

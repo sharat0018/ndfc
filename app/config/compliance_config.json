@@ -1,0 +1,17 @@
+{
+  "require_consent_before_bureau": true,
+  "require_kfs_for_approval": true,
+  "cooling_off_period_days": 3,
+  "consent_scope_required": ["KYC_CHECK", "CREDIT_BUREAU_PULL"],
+  "document_validation": {
+    "allowed_mime_types": {
+      "SALARY_SLIP": ["application/pdf", "image/jpeg", "image/png"],
+      "BANK_STATEMENT": ["application/pdf"],
+      "PROPERTY_DOC": ["application/pdf"],
+      "BUSINESS_DOC": ["application/pdf", "image/jpeg"]
+    },
+    "max_file_size_kb": 5120,
+    "min_file_size_kb": 10
+  },
+  "kyc_verification_required_for_approval": true
+}

@@ -1,0 +1,49 @@
+{
+  "authentication": {
+    "jwt_secret_key": "CHANGE_IN_PRODUCTION",
+    "jwt_algorithm": "HS256",
+    "access_token_expire_minutes": 30,
+    "refresh_token_expire_days": 7
+  },
+  "rate_limiting": {
+    "default": {
+      "requests": 100,
+      "window_seconds": 60
+    },
+    "loan_apply": {
+      "requests": 5,
+      "window_seconds": 3600
+    },
+    "document_upload": {
+      "requests": 20,
+      "window_seconds": 3600
+    },
+    "calculator": {
+      "requests": 50,
+      "window_seconds": 60
+    }
+  },
+  "rbac": {
+    "roles": {
+      "ADMIN": ["*"],
+      "DSA": ["loan:apply", "loan:view", "customer:view", "dsa:handover"],
+      "OPS": ["loan:view", "loan:approve", "document:verify", "underwriting:review"],
+      "CUSTOMER": ["loan:apply", "loan:view:own", "document:upload", "service:request"]
+    }
+  },
+  "encryption": {
+    "algorithm": "AES-256",
+    "fields_to_encrypt": ["pan", "aadhaar", "account_number", "ifsc"]
+  },
+  "session": {
+    "timeout_minutes": 30,
+    "max_concurrent_sessions": 3
+  },
+  "password_policy": {
+    "min_length": 8,
+    "require_uppercase": true,
+    "require_lowercase": true,
+    "require_digit": true,
+    "require_special_char": true
+  }
+}
